@@ -4,7 +4,7 @@
 
 <p>
   <kbd>0 UNSAFE</kbd> &nbsp; <kbd>0 SORRY</kbd> &nbsp; <kbd>0 THIRD-PARTY DEPS</kbd> &nbsp; <kbd>FAIL-CLOSED</kbd> &nbsp; <kbd>ZENODO DOI ARCHIVED</kbd><br/>
-  <sub>Perth, WA &nbsp;·&nbsp; <a href="mailto:branshlee@gmail.com"><code>branshlee@gmail.com</code></a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25734573"><code>DOI 10.5281/zenodo.25734573</code></a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25734600"><code>DOI 10.5281/zenodo.25734600</code></a></sub>
+  <sub>Perth, WA &nbsp;·&nbsp; <a href="mailto:branshlee@gmail.com"><code>branshlee@gmail.com</code></a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25734573"><code>DOI 10.5281/zenodo.25734573</code></a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25794265"><code>DOI 10.5281/zenodo.25794265</code></a></sub>
 </p>
 
 <table>
@@ -16,8 +16,8 @@
     </td>
     <td align="center" width="33%">
       <h3>𝟐𝟔𝟒.𝟏𝟐𝟓 <sub><code>&lt; 265 MiB</code></sub></h3>
-      <h5>𝐚𝐱𝐩𝐚𝐜𝐤 <code>v0.1.0</code></h5>
-      <sub><code>0 unsafe</code> · <code>16/16</code> ᴅʙɢ/ʀᴇʟ · ᴇxᴛ4 ꜱɪɢᴋɪʟʟ<br/><a href="https://doi.org/10.5281/zenodo.25734600"><code>zenodo.25734600</code></a></sub>
+      <h5>𝐚𝐱𝐩𝐚𝐜𝐤 <code>v0.2.0</code></h5>
+      <sub><code>0 unsafe</code> · <code>27/27</code> ᴅʙɢ/ʀᴇʟ · ᴀᴘꜰꜱ+ᴇxᴛ4 ꜱɪɢᴋɪʟʟ<br/><a href="https://doi.org/10.5281/zenodo.25794265"><code>zenodo.25794265</code></a></sub>
     </td>
     <td align="center" width="34%">
       <h3>𝟐𝟕 <sub>ᴅᴇᴄʟꜱ</sub> · 𝟏𝟑/𝟏𝟑 <sub><code>.axc</code></sub></h3>
@@ -34,7 +34,7 @@
 | 𝐑𝐞𝐩𝐨𝐬𝐢𝐭𝐨𝐫𝐲 | 𝐃𝐨𝐦𝐚𝐢𝐧 & 𝐂𝐨𝐫𝐞 𝐏𝐫𝐢𝐦𝐢𝐭𝐢𝐯𝐞 | 𝐓𝐨𝐨𝐥𝐜𝐡𝐚𝐢𝐧 & 𝐓𝐂𝐁 𝐁𝐮𝐝𝐠𝐞𝐭 | 𝐕𝐞𝐫𝐢𝐟𝐢𝐞𝐝 𝐑𝐞𝐥𝐞𝐚𝐬𝐞 𝐌𝐚𝐭𝐫𝐢𝐱 | 𝐏𝐞𝐫𝐦𝐚𝐧𝐞𝐧𝐭 𝐈𝐃 & 𝐋𝐢𝐜𝐞𝐧𝐜𝐞 |
 | :--- | :--- | :--- | :--- | :--- |
 | **[`lean-axiom-guard`](https://github.com/branshlee/lean-axiom-guard)**<br><sub>ᴀxɪᴏᴍ ᴀᴜᴅɪᴛᴏʀ</sub> | 𝐅𝐚𝐢𝐥-𝐂𝐥𝐨𝐬𝐞𝐝 transitive kernel axiom auditor for 𝐿𝑒𝑎𝑛 4 proof closures | `leanprover/lean4:v4.30.0` · Lake `5.0.0`<br><kbd>0 external Lake packages</kbd> (`Init` + `Lean`) | `v0.1.0` · **𝟏𝟕/𝟏𝟕** build · **𝟐𝟕/𝟐𝟕** CLI<br><sub>macOS arm64 & isolated Debian 13 Linux arm64 (`unshare --net`)</sub> | [`10.5281/zenodo.25734573`](https://doi.org/10.5281/zenodo.25734573)<br><sub>Concept: [`zenodo.25734572`](https://doi.org/10.5281/zenodo.25734572)<br>`MIT OR Apache-2.0`</sub> |
-| **[`axpack`](https://github.com/branshlee/axpack)**<br><sub>ɪᴍᴍᴜᴛᴀʙʟᴇ ᴘᴀᴄᴋ ꜱᴛᴏʀᴇ</sub> | 𝐒𝐢𝐧𝐠𝐥𝐞-𝐖𝐫𝐢𝐭𝐞𝐫 bounded pure-SHA-256 content-addressed pack store | `rustc 1.100.1` · Edition `2024`<br><kbd>#![forbid(unsafe_code)]</kbd> · <kbd>0 crates</kbd> | `v0.1.0` · **𝟏𝟔/𝟏𝟔** Debug & Release · `clippy -D warnings`<br><sub>macOS arm64 & Debian 13 Linux `ext4` `SIGKILL` recovery</sub> | [`10.5281/zenodo.25734600`](https://doi.org/10.5281/zenodo.25734600)<br><sub>Concept: [`zenodo.25734599`](https://doi.org/10.5281/zenodo.25734599)<br>`MIT OR Apache-2.0`</sub> |
+| **[`axpack`](https://github.com/branshlee/axpack)**<br><sub>ɪᴍᴍᴜᴛᴀʙʟᴇ ᴘᴀᴄᴋ ꜱᴛᴏʀᴇ</sub> | 𝐒𝐢𝐧𝐠𝐥𝐞-𝐖𝐫𝐢𝐭𝐞𝐫 bounded pure-SHA-256 content-addressed pack store | `rustc 1.100.1` · Edition `2024`<br><kbd>#![forbid(unsafe_code)]</kbd> · <kbd>0 crates</kbd> | `v0.2.0` · **𝟐𝟕/𝟐𝟕** Debug & Release · `clippy -D warnings`<br><sub>macOS arm64 (APFS) & Debian 13 Linux (`ext4`) `SIGKILL` kernel-lock recovery</sub> | [`10.5281/zenodo.25794265`](https://doi.org/10.5281/zenodo.25794265)<br><sub>Concept: [`zenodo.25734599`](https://doi.org/10.5281/zenodo.25734599)<br>`MIT OR Apache-2.0`</sub> |
 | **[`axiom-research`](https://github.com/branshlee/axiom-research)**<br><sub>ᴢᴇʀᴏ-ʟʟᴍ ᴘʀᴏᴏꜰ ᴀʀᴄʜɪᴠᴇ</sub> | 𝐅𝐨𝐮𝐫-𝐋𝐚𝐲𝐞𝐫 scientific monograph archive: 𝐿𝑒𝑎𝑛 4 blueprints + `.axc` lossless closures | Lean `4.30.0` (`0` Mathlib) · Python 3 stdlib · Tectonic CI<br><kbd>0 verifier deps</kbd> | Monographs `0001`–`0003` · **𝟐𝟕** kernel decls (`0 sorry`) · **𝟏𝟑/𝟏𝟑** `.axc` (`1.08×–7.24×`) | Public CI Verified<br><sub>*Archive DOI deferred while active*<br>`CC BY 4.0`</sub> |
 
 ---
@@ -56,7 +56,7 @@
 
 ---
 
-<h3>ℬ. &nbsp; <a href="https://github.com/branshlee/axpack"><code>axpack</code></a> <code>v0.1.0</code> &nbsp;—&nbsp; <sub>𝒮𝒾𝓃ℊ𝓁ℯ-𝒫𝒶𝓈𝓈 ℬℴ𝓊𝓃𝒹ℯ𝒹 𝒞ℴ𝓃𝓉ℯ𝓃𝓉-𝒜𝒹𝒹𝓇ℯ𝓈𝓈ℯ𝒹 𝒫𝒶𝒸𝓀 𝒮𝓉ℴ𝓇ℯ</sub></h3>
+<h3>ℬ. &nbsp; <a href="https://github.com/branshlee/axpack"><code>axpack</code></a> <code>v0.2.0</code> &nbsp;—&nbsp; <sub>𝒮𝒾𝓃ℊ𝓁ℯ-𝒫𝒶𝓈𝓈 ℬℴ𝓊𝓃𝒹ℯ𝒹 𝒞ℴ𝓃𝓉ℯ𝓃𝓉-𝒜𝒹𝒹𝓇ℯ𝓈𝓈ℯ𝒹 𝒫𝒶𝒸𝓀 𝒮𝓉ℴ𝓇ℯ</sub></h3>
 
 > <h4>𝐂𝐨𝐧𝐭𝐞𝐧𝐭 𝐈𝐝𝐞𝐧𝐭𝐢𝐭𝐲 & 𝐏𝐫𝐨𝐯𝐞𝐧 𝐒𝐢𝐧𝐠𝐥𝐞-𝐏𝐚𝐬𝐬 𝐈𝐨𝐁𝐮𝐝𝐠𝐞𝐭</h4>
 >
@@ -75,8 +75,8 @@ Wire Layout (Little-Endian · Pure SHA-256 · Zero Reserved/Flag Bits · Zero Tr
 
 - **𝐙𝐞𝐫𝐨-𝐃𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐜𝐲 𝐒𝐚𝐟𝐞 𝐑𝐮𝐬𝐭** <sub>`[#![forbid(unsafe_code)]]`</sub> — Built purely on Rust `std` (Edition 2024, `rustc 1.100.1`) with an in-crate incremental FIPS 180-4 SHA-256 implementation and `0` third-party crates.
 - **𝐒𝐢𝐧𝐠𝐥𝐞-𝐏𝐚𝐬𝐬 𝐈𝐨𝐁𝐮𝐝𝐠𝐞𝐭 & 𝐅𝐚𝐢𝐥-𝐂𝐥𝐨𝐬𝐞𝐝 𝐆𝐮𝐚𝐫𝐝𝐬** <sub>`[16 KiB stream]`</sub> — `verify()` and `recover()` stream every committed pack in one forward pass (`DoubleReadViolation` on duplicate scans; `TooManyCandidatePacks` if `> 4` candidates exist without silent truncation or deletion; `StoreFull` pre-write when `active_packs == 4`). `get()` verifies `fd` size against the committed manifest and recomputes `SHA-256(payload)` on every read.
-- **𝐅𝐢𝐥𝐞𝐬𝐲𝐬𝐭𝐞𝐦 & 𝐑𝐞𝐜𝐨𝐯𝐞𝐫𝐲 𝐂𝐨𝐧𝐭𝐫𝐚𝐜𝐭** <sub>`[0700 / 0600]`</sub> — Single-writer exclusive `0600` `store.lock`, `lstat`+`fstat` `(dev, ino)` symlink and hardlink (`nlink != 1`) rejection, and `Store::open_for_recovery()` gating all reads/writes with `RecoveryRequired` until `recover()` succeeds without ever promoting unrenamed `staging/manifest.tmp`.
-- **𝐄𝐩𝐢𝐬𝐭𝐞𝐦𝐢𝐜 𝐍𝐨𝐧-𝐂𝐥𝐚𝐢𝐦𝐬** <sub>`[ʙᴏᴜɴᴅᴀʀʏ]`</sub> — SHA-256 provides content addressing and non-adversarial corruption detection only (not encryption, MAC, or FIPS-validated crypto); hardware power-loss storage-controller volatility, XFS, NFS/SMB, and Windows NTFS remain explicitly outside `v0.1.0` software-VM verification scope.
+- **𝐅𝐢𝐥𝐞𝐬𝐲𝐬𝐭𝐞𝐦 & 𝐑𝐞𝐜𝐨𝐯𝐞𝐫𝐲 𝐂𝐨𝐧𝐭𝐫𝐚𝐜𝐭** <sub>`[0700 / 0600]`</sub> — Single-writer OS kernel-enforced `std::fs::File::try_lock()` with crash-atomic `axpack-lock-v2` header (`hard_link` initial publish, offset-15 PID-suffix updates, automatic kernel lock release across `SIGKILL` without `Drop` unlink), canonical `Store::root()`, `lstat`+`fstat` `(dev, ino)` / `nlink == 1` rejection, managed dir entry cap (`MAX_STORE_DIR_ENTRIES = 64`), and `Store::open_for_recovery()` gating all reads/writes with `RecoveryRequired` until `recover()` succeeds without ever promoting unrenamed `staging/manifest.tmp`.
+- **𝐄𝐩𝐢𝐬𝐭𝐞𝐦𝐢𝐜 𝐍𝐨𝐧-𝐂𝐥𝐚𝐢𝐦𝐬** <sub>`[ʙᴏᴜɴᴅᴀʀʏ]`</sub> — SHA-256 provides content addressing and non-adversarial corruption detection only (not encryption, MAC, or FIPS-validated crypto); hardware power-loss storage-controller volatility, XFS, NFS/SMB, and Windows NTFS remain explicitly outside `v0.2.0` software-VM verification scope.
 
 ---
 
@@ -98,13 +98,13 @@ Wire Layout (Little-Endian · Pure SHA-256 · Zero Reserved/Flag Bits · Zero Tr
 
 <h2>𝕀𝕀𝕀. &nbsp; 𝕮𝖗𝖔𝖘𝖘-𝕽𝖊𝖕𝖔𝖘𝖎𝖙𝖔𝖗𝖞 𝕴𝖓𝖛𝖆𝖗𝖎𝖆𝖓𝖙𝖘 𝕸𝖆𝖙𝖗𝖎𝖝 &nbsp; <sub><code>ꜱʜᴀʀᴇᴅ ᴇɴɢɪɴᴇᴇʀɪɴɢ ꜱᴛᴀɴᴅᴀʀᴅꜱ</code></sub></h2>
 
-| 𝐈𝐧𝐯𝐚𝐫𝐢𝐚𝐧𝐭 | `lean-axiom-guard` (`v0.1.0`) | `axpack` (`v0.1.0`) | `axiom-research` (ʟɪᴠᴇ) |
+| 𝐈𝐧𝐯𝐚𝐫𝐢𝐚𝐧𝐭 | `lean-axiom-guard` (`v0.1.0`) | `axpack` (`v0.2.0`) | `axiom-research` (ʟɪᴠᴇ) |
 | :--- | :--- | :--- | :--- |
 | **𝐄𝐱𝐭𝐞𝐫𝐧𝐚𝐥 𝐃𝐞𝐩𝐬** | `0` third-party Lake packages | `0` third-party Cargo crates | `0` Python verifier / `0` Mathlib deps |
 | **𝐒𝐚𝐟𝐞𝐭𝐲 𝐂𝐨𝐫𝐞** | Lean 4.30 kernel `collectAxioms` | `#![forbid(unsafe_code)]`, checked arithmetic | Lean 4.30 kernel + pure Python 3 stdlib |
 | **𝐃𝐞𝐭𝐞𝐫𝐦𝐢𝐧𝐢𝐬𝐦** | Canonical sort + SHA-256 policy/target digests | Deterministic LE codecs + SHA-256 object/pack/manifest | SHA-256 `MANIFEST.sha256` + `PROVENANCE.json` |
 | **𝐅𝐚𝐢𝐥-𝐂𝐥𝐨𝐬𝐞𝐝** | `ERROR (2) ≻ REJECT (1) ≻ PASS (0)` | Hard `IoBudget` (`265 MiB`), zero silent deletion | Non-zero exit on any proof, bit, or hash mismatch |
-| **𝐏𝐚𝐭𝐡 𝐇𝐲𝐠𝐢𝐞𝐧𝐞** | Symlink-safe atomic temp report write | `lstat`+`fstat` `(dev, ino)`, `nlink == 1`, `0700`/`0600` | Immutable content-addressed hash-chained artifacts |
+| **𝐏𝐚𝐭𝐡 𝐇𝐲𝐠𝐢𝐞𝐧𝐞** | Symlink-safe atomic temp report write | `File::try_lock()` (`axpack-lock-v2`), `lstat`+`fstat` `(dev, ino)`, `nlink == 1`, `0700`/`0600` | Immutable content-addressed hash-chained artifacts |
 | **𝐑𝐞𝐩𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧** | `lake build` + `run_at40_at42_tests.py` | `cargo clippy` + `cargo test --offline [--release]` | `./verify.sh` (`lake build` + `verify_closure.py`) |
 
 ---
@@ -116,7 +116,7 @@ Wire Layout (Little-Endian · Pure SHA-256 · Zero Reserved/Flag Bits · Zero Tr
 git clone https://github.com/branshlee/lean-axiom-guard.git
 cd lean-axiom-guard && lake build && python3 -B scripts/run_at40_at42_tests.py
 
-# 2. Safe-Rust bounded content-addressed pack store (16/16 Debug & Release)
+# 2. Safe-Rust bounded content-addressed pack store (27/27 Debug & Release)
 git clone https://github.com/branshlee/axpack.git
 cd axpack && cargo fmt --check && cargo clippy --offline --all-targets -- -D warnings
 cargo test --offline && cargo test --offline --release
